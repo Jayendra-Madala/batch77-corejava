@@ -22,8 +22,14 @@ public class TestCollectionsDemo5 {
 		vegetables.add("karbuja");
 		vegetables.add("kakarakay");
 		System.out.println(vegetables);
+		Object[] veg =  vegetables.toArray();
+		for(Object obj : veg) {
+			System.out.println(obj);
+		}
 		
 		System.out.println(fruits.retainAll(vegetables));
+		
+		System.out.println(fruits);
 		
 		
 		System.out.println("Main method ended");
