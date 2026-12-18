@@ -8,7 +8,7 @@ public class TestStackDemo2 {
 		
 		Stack<Integer> rollNum = new Stack<>();
 		
-		if(rollNum.isEmpty()) {
+		if(rollNum.empty()) {
 			rollNum.push(19);
 			rollNum.push(21);
 			rollNum.push(23);
